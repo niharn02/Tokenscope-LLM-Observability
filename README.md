@@ -6,9 +6,6 @@ TokenScope is a Python SDK with a self-hosted Flask tracker and dashboard. It ca
 
 It is designed to be added to an existing application without changing how that application builds prompts or invokes models. TokenScope observes supported calls and sends privacy-conscious metadata to a tracker that you control.
 
-> **Repository name suggestion:** `tokenscope-llm-observability`  
-> **Package name:** `tokenscope-sdk`
-
 ---
 
 ## What TokenScope does
@@ -221,7 +218,7 @@ The tracker is self-hosted. It receives telemetry from your application and serv
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/tokenscope-llm-observability.git
+git clone https://github.com/niharn02/tokenscope-llm-observability.git
 cd tokenscope-llm-observability
 ```
 
@@ -310,7 +307,7 @@ There are two parts:
 After pushing this repository, install it directly from GitHub:
 
 ```bash
-pip install "git+https://github.com/<your-username>/tokenscope-llm-observability.git"
+pip install "git+https://github.com/niharn02/tokenscope-llm-observability.git"
 ```
 
 The base SDK dependencies include `requests` and `langchain-core`.
@@ -404,7 +401,7 @@ When no sink is supplied, TokenScope uses `LocalSink` and appends captured spans
 TokenScope also supports usage-only instrumentation for an explicitly configured HTTPX `Client` or `AsyncClient`. Install the optional dependency:
 
 ```bash
-pip install "tokenscope-sdk[httpx]"
+pip install "tokenscope-sdk[httpx] @ git+https://github.com/niharn02/tokenscope-llm-observability.git"
 ```
 
 Example:
