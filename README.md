@@ -590,4 +590,6 @@ The example prompts for the TokenScope API key. Do not hardcode real API keys in
 
 ## License
 
-No open-source license is included yet. Choose and add a license before publishing if you want to specify how others may use, modify and distribute this project.
+TokenScope is licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, distribute and build upon this project in accordance with the terms of the MIT License.
